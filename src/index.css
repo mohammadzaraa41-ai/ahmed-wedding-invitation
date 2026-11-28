@@ -1,0 +1,61 @@
+:root {
+  --night: #0c0d0c;
+  --ink: #141412;
+  --ink-soft: #5e5a52;
+  --ivory: #f5efe4;
+  --ivory-deep: #ebe2d2;
+  --olive: #1b261e;
+  --gold: #c9a45c;
+  --gold-deep: #9a7633;
+  --gold-soft: #e7cf96;
+
+  --font-heading: 'Noto Kufi Arabic', system-ui, sans-serif;
+  --font-body: 'Readex Pro', system-ui, sans-serif;
+  --font-latin: 'Cormorant Garamond', Georgia, serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: var(--night);
+  color: #ffffff;
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#root {
+  height: 100%;
+}
+
+button {
+  font-family: inherit;
+}
+
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+.font-latin {
+  font-family: var(--font-latin);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
